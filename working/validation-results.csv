@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal operation,1,1,PASS,evidence/T01_output.png; python/controller.py
+T02,Missing input,ERROR - Missing input_b,ERROR: Missing input_b,PASS,evidence/T02_output.png; python/controller.py
+T03,Invalid input,ERROR - Invalid input_a,ERROR: Invalid input_a,PASS,evidence/T03_output.png; python/controller.py
